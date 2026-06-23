@@ -1,0 +1,15 @@
+name = "myndraya-api"
+main = "src/worker.js"
+compatibility_date = "2026-06-20"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "myndraya-db"
+database_id = "e156f6d4-f2e2-47b5-ae18-29b79b497027"
+
+[[r2_buckets]]
+binding = "MEDIA_BUCKET"
+bucket_name = "myndraya-media"
+
+[vars]
+PUBLIC_MEDIA_BASE_URL = "https://REPLACE_WITH_PUBLIC_R2_OR_CUSTOM_DOMAIN"
